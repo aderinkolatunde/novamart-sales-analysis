@@ -25,6 +25,10 @@ This project focuses on analysing sales data for NovaMart using Microsoft Excel.
 - Analytical thinking
 - Business reporting and data interpretation
 
+## Dashboard Preview
+
+![NovaMart Sales Dashboard](novamart-dashboard.png)
+
 ## Project File
 The Excel workbook containing the project analysis is available in this repository.
 
